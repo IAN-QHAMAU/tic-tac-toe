@@ -1,10 +1,10 @@
-# 🎮 Tic Tac Toe Game (Python)
+#  Tic Tac Toe Game (Python)
 
 A simple **console-based Tic Tac Toe game** built using Python. The player competes against the computer in the classic 3x3 grid game. The project demonstrates fundamental Python programming concepts including functions, loops, conditional logic, lists, tuples, and basic game logic.
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This project implements a fully playable Tic Tac Toe game where:
 
@@ -17,7 +17,7 @@ The game runs entirely in the terminal and provides an interactive experience th
 
 ---
 
-## 🎯 Features
+##  Features
 
 ✅ Interactive terminal gameplay  
 ✅ Player vs Computer mode  
@@ -30,7 +30,7 @@ The game runs entirely in the terminal and provides an interactive experience th
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **Python 3**
 - Python built-in modules:
@@ -49,7 +49,7 @@ tic_tac_toe/
 
 ---
 
-## ▶️ How to Run
+##  How to Run
 
 ### 1. Clone the repository
 
@@ -71,7 +71,7 @@ python3 tictactoe.py
 
 ---
 
-## 🎮 How to Play
+##  How to Play
 
 The game board uses numbers from **1 to 9** to represent available positions.
 
@@ -170,7 +170,7 @@ The game uses:
 
 ---
 
-## 🔄 Game Flow
+##  Game Flow
 
 ```
 Start Game
@@ -192,7 +192,7 @@ Display Result
 
 ---
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 Possible improvements for future versions:
 
